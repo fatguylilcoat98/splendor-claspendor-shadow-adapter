@@ -1,0 +1,19 @@
+{
+  "name": "splendor-claspendor-shadow-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Transparent shadow proxy between Splendor's CLASPION client and CLASPION's governance endpoint, with side-channel clasp-endor classification for diff analysis. Splendor's behavior is unchanged; clasp-endor's verdict is observed-only.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "optionalDependencies": {
+    "pg": "^8.11.0"
+  }
+}

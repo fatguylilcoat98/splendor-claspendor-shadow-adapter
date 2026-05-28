@@ -1,0 +1,3 @@
+[submodule "clasp-endor"]
+	path = clasp-endor
+	url = https://github.com/fatguylilcoat98/clasp-endor.git

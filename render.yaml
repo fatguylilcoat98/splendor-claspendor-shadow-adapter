@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: splendor-claspendor-shadow-adapter
+    env: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: CLASPION_UPSTREAM_URL
+        sync: false
+      - key: CLASPENDOR_SHADOW_ENABLED
+        value: "true"
+      - key: CLASPENDOR_PATH
+        value: "./clasp-endor"
+      # Render's filesystem is ephemeral; default to stdout here so the
+      # diff log survives restarts via Render's log capture. The module
+      # default is jsonl per design — override is here, not in code.
+      - key: DIFF_LOG_SINK
+        value: "stdout"
+      - key: NODE_VERSION
+        value: "20"
